@@ -3,15 +3,19 @@
   "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.exe",
   "update_url": "https://t.me/CG_Viz_Explorer",
   "changelog_uk": [
-    "🎨 Студійний генератор PBR-карт: 7 незалежних карт (Albedo Delight, багатошарова Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), пресети матеріалів і рушіїв (Corona Physical/Legacy, V-Ray, OpenGL), 4 режими прев'ю (3D-сфера з режимом «Тільки активна карта», 2D, шторка До/Після, сітка 2×2) та кнопка «Зібрати в 3ds Max»",
-    "🧩 Оновлений генератор безшовних текстур: інтерактивна обрізка (Crop) і вирівнювання кута, алгоритми Smooth 2-Pass / Smart Seam / Multiband (без двоїння), 5 профілів плавності, незалежна ширина шва X/Y (від 0%), пресети текстур, 2D-тайлінг, 3D-сфера та перехід «Зберегти ➔ PBR» в 1 клік",
-    "🎯 Мультипроєктний підбір (Project Kit): створення й перемикання кількох проєктів-пресетів, контекстна панель керування, автоочистка при виході та видалення відсутніх файлів",
-    "🚀 Фонова перевірка оновлень через GitHub зі списком змін (Changelog) та виправленим порівнянням версій"
+    "🎨 Студійний генератор PBR-карт: 7 незалежних карт (Albedo Delight, багатошарова Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), пресети поверхонь і рушіїв (Corona Physical/Legacy, V-Ray, OpenGL), 4 режими прев'ю (3D-сфера з режимом «Тільки активна карта», 2D, шторка До/Після, сітка 2×2) та збірка матеріалу в 3ds Max в 1 клік",
+    "🧩 Оновлений генератор безшовних текстур: інтерактивна обрізка (Crop) і вирівнювання кута, алгоритми Smooth 2-Pass / Smart Seam / Multiband (без двоїння), 8 пресетів, 5 профілів плавності, незалежна ширина шва X/Y (від 0%), 2D-тайлінг, 3D-сфера та перехід «Зберегти ➔ PBR» в 1 клік",
+    "🎯 Мультипроєктний підбір (Project Kit): створення й перемикання кількох проєктів-пресетів, контекстна панель керування, автоочистка при виході (таймер) та видалення відсутніх файлів",
+    "⌨️ Гарячі клавіші в галереї та оверлеї: Space (швидкий перегляд), F (Обране ⭐), P (активний проєкт 🎯), T (вікно тегів 🏷), Ctrl+F (фокус у пошук) та Ctrl+C (копіювання шляхів) — працюють на EN та UK розкладках",
+    "✨ Оновлений студійний дизайн діалогів: єдиний картковий інтерфейс для темної та світлої тем у вікнах Активації (із перемикачем теми ☀️/🌙), Вітального вікна (3 кроки швидкого старту), «Про програму» (6 інтерактивних карток) та Оновлення",
+    "🚀 Фонова перевірка оновлень через GitHub: асинхронна перевірка без затримки запуску програми, картковий список змін (Changelog), пропуск версії та точне порівняння версій"
   ],
   "changelog_en": [
     "🎨 Studio PBR Map Generator: 7 independent maps (Albedo Delight, multi-layer Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), surface & render-engine presets (Corona Physical/Legacy, V-Ray, OpenGL), 4 preview modes (3D sphere with 'Active map only', 2D, Before/After split, 2×2 grid), and one-click 'Build in 3ds Max'",
-    "🧩 Upgraded Seamless Texture Generator: interactive Crop & angle straightening, Smooth 2-Pass / Smart Seam / Multiband (ghosting-free) blending, 5 falloff curves, independent X/Y seam width (from 0%), material presets, 2D tiling, 3D sphere preview, and one-click 'Save ➔ PBR' workflow",
-    "🎯 Multi-Project Selection (Project Kit): multiple project presets, contextual toolbar expansion, auto-clear on exit, and missing-file cleanup",
-    "🚀 Background update checker via GitHub with a What's New changelog and accurate version comparison"
+    "🧩 Upgraded Seamless Texture Generator: interactive Crop & angle straightening, Smooth 2-Pass / Smart Seam / Multiband (ghosting-free) blending, 8 material presets, 5 falloff curves, independent X/Y seam width (from 0%), 2D tiling, 3D sphere preview, and one-click 'Save ➔ PBR' workflow",
+    "🎯 Multi-Project Selection (Project Kit): multiple project presets, contextual toolbar expansion, per-project auto-clear on exit timer, and missing-file cleanup",
+    "⌨️ Gallery & Overlay Hotkeys: Space (quick preview), F (Favorites ⭐), P (active Project Kit 🎯), T (Manage Tags 🏷), Ctrl+F (focus search bar), and Ctrl+C (copy paths) — layout-independent across EN & UK keyboards",
+    "✨ Redesigned Studio Dialogs: unified card-based Dark & Light UI across Startup Activation (with instant theme toggle ☀️/🌙), Welcome Quick Start (3 interactive setup steps), About (6 interactive feature cards), and Update dialogs",
+    "🚀 Background GitHub Updater: non-blocking update check after startup, card-based What's New changelog, skip-version option, and strict version comparison"
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "latest_version": "0.1.8",
+  "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.exe",
+  "update_url": "https://t.me/CG_Viz_Explorer",
+  "changelog_uk": [
+    "🎨 Студійний генератор PBR-карт: 7 незалежних карт (Albedo Delight, багатошарова Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), пресети матеріалів і рушіїв (Corona Physical/Legacy, V-Ray, OpenGL), 4 режими прев'ю (3D-сфера з режимом «Тільки активна карта», 2D, шторка До/Після, сітка 2×2) та кнопка «Зібрати в 3ds Max»",
+    "🧩 Оновлений генератор безшовних текстур: інтерактивна обрізка (Crop) і вирівнювання кута, алгоритми Smooth 2-Pass / Smart Seam / Multiband (без двоїння), 5 профілів плавності, незалежна ширина шва X/Y (від 0%), пресети текстур, 2D-тайлінг, 3D-сфера та перехід «Зберегти ➔ PBR» в 1 клік",
+    "🎯 Мультипроєктний підбір (Project Kit): створення й перемикання кількох проєктів-пресетів, контекстна панель керування, автоочистка при виході та видалення відсутніх файлів",
+    "🚀 Фонова перевірка оновлень через GitHub зі списком змін (Changelog) та виправленим порівнянням версій"
+  ],
+  "changelog_en": [
+    "🎨 Studio PBR Map Generator: 7 independent maps (Albedo Delight, multi-layer Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), surface & render-engine presets (Corona Physical/Legacy, V-Ray, OpenGL), 4 preview modes (3D sphere with 'Active map only', 2D, Before/After split, 2×2 grid), and one-click 'Build in 3ds Max'",
+    "🧩 Upgraded Seamless Texture Generator: interactive Crop & angle straightening, Smooth 2-Pass / Smart Seam / Multiband (ghosting-free) blending, 5 falloff curves, independent X/Y seam width (from 0%), material presets, 2D tiling, 3D sphere preview, and one-click 'Save ➔ PBR' workflow",
+    "🎯 Multi-Project Selection (Project Kit): multiple project presets, contextual toolbar expansion, auto-clear on exit, and missing-file cleanup",
+    "🚀 Background update checker via GitHub with a What's New changelog and accurate version comparison"
+  ]
+}

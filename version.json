@@ -1,21 +1,21 @@
 {
-  "latest_version": "0.1.8",
+  "latest_version": "0.1.9",
   "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.exe",
   "update_url": "https://t.me/CG_Viz_Explorer",
   "changelog_uk": [
-    "🎨 Студійний генератор PBR-карт: 7 незалежних карт (Albedo Delight, багатошарова Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), пресети поверхонь і рушіїв (Corona Physical/Legacy, V-Ray, OpenGL), 4 режими прев'ю (3D-сфера з режимом «Тільки активна карта», 2D, шторка До/Після, сітка 2×2) та збірка матеріалу в 3ds Max в 1 клік",
-    "🧩 Оновлений генератор безшовних текстур: інтерактивна обрізка (Crop) і вирівнювання кута, алгоритми Smooth 2-Pass / Smart Seam / Multiband (без двоїння), 8 пресетів, 5 профілів плавності, незалежна ширина шва X/Y (від 0%), 2D-тайлінг, 3D-сфера та перехід «Зберегти ➔ PBR» в 1 клік",
-    "🎯 Мультипроєктний підбір (Project Kit): створення й перемикання кількох проєктів-пресетів, контекстна панель керування, автоочистка при виході (таймер) та видалення відсутніх файлів",
-    "⌨️ Гарячі клавіші в галереї та оверлеї: Space (швидкий перегляд), F (Обране ⭐), P (активний проєкт 🎯), T (вікно тегів 🏷), Ctrl+F (фокус у пошук) та Ctrl+C (копіювання шляхів) — працюють на EN та UK розкладках",
-    "✨ Оновлений студійний дизайн діалогів: єдиний картковий інтерфейс для темної та світлої тем у вікнах Активації (із перемикачем теми ☀️/🌙), Вітального вікна (3 кроки швидкого старту), «Про програму» (6 інтерактивних карток) та Оновлення",
-    "🚀 Фонова перевірка оновлень через GitHub: асинхронна перевірка без затримки запуску програми, картковий список змін (Changelog), пропуск версії та точне порівняння версій"
+    "📷 Пакетний рендер 3D-прев'ю (3dsmaxbatch.exe, 3ds Max 2022–2026+): фонова генерація прев'ю для архівів (.zip, .rar, .7z) та 3D-моделей (.max, .fbx, .obj) без відкриття вікна 3ds Max — запуск із меню «Інструменти», ПКМ по папці або по виділених файлах у галереї",
+    "👁 Інтерактивний Live-перегляд: постійна фонова сесія 3ds Max (384 / 512 / 640 px) миттєво оновлює кадр при зміні ракурсу, фону, HDRI, сірмату чи сітки без перезапуску рендер-рушія",
+    "🎥 Corona / V-Ray CPU / V-Ray GPU та власні .max-сцени: вбудована процедурна студія з двостороннім автоконвертером матеріалів (Corona ↔ V-Ray / Physical / Standard), постановкою на підлогу Z=0, очищенням підлог і ламп моделі, а також підтримка власних .max-сцен із автоматичним скануванням та вибором камер (окремо або всі одразу)",
+    "🎨 Ракурси, фони, шейдинг та водяний знак: мультикамера (Основний, Спереду, Збоку, Ззаду, Зверху) + 1–8 видів обертання, 4 фони (Білий, Сірий, Темний графіт, Прозорий альфа), режими Оригінал / Сірмат (Clay) / Сітка (Wireframe) / Сірмат + Сітка та опціональний адаптивний логотип «CG-Viz Explorer» у куті",
+    "⚙️ Контроль якості та автоматизація черги: зупинка за пасами, рівнем шуму (Noise %) або обома, експорт у JPG / PNG / WebP / TIFF / TGA / BMP, готові та власні пресети, таймер ETA, продовження перерваної черги, повтор лише помилкових файлів, ліміт розміру та автотегування (Missing Textures / Render Error)",
+    "🛠️ Покращення стабільності та UI: повністю локалізовані діалоги вибору файлів і підтверджень без системних помилок Windows/OneDrive, виправлено випадкове спрацювання Enter у полях вводу, додано захист від прокрутки колесом миші, векторні стрілочки та підказки"
   ],
   "changelog_en": [
-    "🎨 Studio PBR Map Generator: 7 independent maps (Albedo Delight, multi-layer Normal Fine/Medium/Large, Bump, 16-bit Displacement, Roughness, Glossiness/Reflect, AO), surface & render-engine presets (Corona Physical/Legacy, V-Ray, OpenGL), 4 preview modes (3D sphere with 'Active map only', 2D, Before/After split, 2×2 grid), and one-click 'Build in 3ds Max'",
-    "🧩 Upgraded Seamless Texture Generator: interactive Crop & angle straightening, Smooth 2-Pass / Smart Seam / Multiband (ghosting-free) blending, 8 material presets, 5 falloff curves, independent X/Y seam width (from 0%), 2D tiling, 3D sphere preview, and one-click 'Save ➔ PBR' workflow",
-    "🎯 Multi-Project Selection (Project Kit): multiple project presets, contextual toolbar expansion, per-project auto-clear on exit timer, and missing-file cleanup",
-    "⌨️ Gallery & Overlay Hotkeys: Space (quick preview), F (Favorites ⭐), P (active Project Kit 🎯), T (Manage Tags 🏷), Ctrl+F (focus search bar), and Ctrl+C (copy paths) — layout-independent across EN & UK keyboards",
-    "✨ Redesigned Studio Dialogs: unified card-based Dark & Light UI across Startup Activation (with instant theme toggle ☀️/🌙), Welcome Quick Start (3 interactive setup steps), About (6 interactive feature cards), and Update dialogs",
-    "🚀 Background GitHub Updater: non-blocking update check after startup, card-based What's New changelog, skip-version option, and strict version comparison"
+    "📷 Batch 3D Preview Renderer (3dsmaxbatch.exe, 3ds Max 2022–2026+): headless preview rendering for archives (.zip, .rar, .7z) and 3D models (.max, .fbx, .obj) without opening the 3ds Max UI — launch from Tools menu, folder tree context menu, or selected gallery items",
+    "👁 Interactive Live Preview: persistent background 3ds Max session (384 / 512 / 640 px) updates the preview frame on the fly as you adjust camera angle, background, HDRI, clay, or wireframe without restarting the engine",
+    "🎥 Corona / V-Ray CPU / V-Ray GPU & Custom .max Scenes: procedural studio with two-way material conversion (Corona ↔ V-Ray / Physical / Standard), auto-grounding to Z=0, model floor/light cleanup, and custom .max scene support with automatic camera scanning and selection (single or all scene cameras)",
+    "🎨 Multi-Angle, Backgrounds, Shading & Watermark: multi-angle auto-camera (Main, Front, Side, Back, Top) + 1–8 turntable views, 4 studio backgrounds (White, Light Gray, Dark Graphite, Transparent Alpha), Original / Clay / Wireframe Overlay / Clay + Wireframe modes, and optional contrast-adaptive 'CG-Viz Explorer' corner watermark",
+    "⚙️ Quality Control & Queue Automation: stop by passes, Noise %, or both; export to JPG / PNG / WebP / TIFF / TGA / BMP; built-in & custom presets; live ETA, resume interrupted queue, retry failed items only, file-size skip limit, and auto-tagging (Missing Textures / Render Error)",
+    "🛠️ Stability & UI Refinements: fully localized file-picker and confirmation dialogs avoiding native Windows/OneDrive exceptions, fixed unintended Enter key triggers in spinboxes, added mouse-wheel scroll protection, crisp vector chevrons, and tooltips"
   ]
 }

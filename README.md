@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🎨 CG-Viz Explorer <code>v0.1.9</code></h1>
+  <h1>🎨 CG-Viz Explorer </h1>
   <p><b>The ultimate 3D asset manager for 3ds Max | Потужний та швидкий менеджер 3D-асетів</b></p>
   <p>
     <a href="#english-version-">🇬🇧 English</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#українська-версія-">🇺🇦 Українська</a>

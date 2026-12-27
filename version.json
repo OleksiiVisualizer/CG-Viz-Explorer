@@ -1,21 +1,19 @@
 {
-  "latest_version": "0.2.0",
-  "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.exe",
+  "latest_version": "0.2.1",
+  "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.v0.2.1.exe",
   "update_url": "https://t.me/CG_Viz_Explorer",
   "changelog_uk": [
-    "📍 Показати розташування у каталозі: ПКМ по будь-якому файлу (у глобальному пошуку, тегах, Улюбленому чи Project Kit) автоматично відкриває його папку в дереві каталогів і підсвічує картку та папку плавною анімацією; якщо файл є одразу в кількох каталогах, відкривається вікно вибору розташування",
-    "✨ Оновлений сучасний інтерфейс та анімації (Dark / Light): спливаючі Toast-сповіщення, плавне згортання панелі проєктів, м'яка поява меню, діалогів і мініатюр, shimmer-прогрес завантаження, оновлене верхнє меню та чіткі векторні SVG-стрілки у всіх випадаючих списках і числових полях",
-    "🏷️ Комбінована палітра іконок тегів: яскраві 3D-емодзі зверху + 138 кольорових PNG-іконок (24×24) по 14 категоріях із живим пошуком знизу в діалогах створення та перейменування тегів, із адаптивним фарбуванням під колір тегу та тему",
-    "⚡ Оптимізація RAM і швидкодії: обмежений LRU-кеш мініатюр, кешування SVG-іконок і mtime-кеш непарних файлів для плавнішого скролу великих бібліотек, а також оптимізований фоновий завантажувач мініатюр без холостого навантаження на CPU",
-    "🔌 Покращення 3ds Max, пакетного рендеру та генераторів: виправлено міжпотокові сповіщення при імпорті/мерджі, імпорт .obj/.3ds/.stl/.dae, підтримку HDRIMapName у V-Ray 5–7, інверсію Roughness для Corona Legacy та OpenGL Normal у PBR, збереження PNG/TIFF/TGA/WebP без подвійного стиснення, конвертацію roughness V-Ray → Corona, встановлення студії поверх Read-Only файлів, ізольований Word COM і HDR/EXR-тонмапінг",
-    "🌍 Локалізація (UK / EN): повна синхронізація всіх перекладів, уніфікація «Улюблене», локалізовані повідомлення апдейтера та виправлення орфографії базових тегів"
+    "🧠 AI візуальний пошук по фото (CLIP / ONNX, офлайн): пошук схожих 3D-моделей, матеріалів і текстур за референсом (Drag & Drop, Ctrl+V або з картки в галереї); вбудований індексатор із прискоренням на NVIDIA RTX (DirectML GPU) та підтримкою CPU, роботою програми під час індексації, вибором ліміту (20–2000) і збереженням налаштувань",
+    "📄 Вбудований експорт PDF-каталогів: створення PDF із мініатюрами й назвами файлів прямо з каталогу, тегу або поточного в'юпорта; формати A4/A3 (книжкова/альбомна), світла/темна сторінка, автостиснення під ліміт МБ та послідовний експорт по дереву підкаталогів і підтегів (в один PDF або окремими файлами)",
+    "🏷️ Оновлене дерево тегів і каталогів: у дереві тегів додано перемикач «Відображати файли з підтегів» і дію «Застосувати до підтегів» за аналогією з каталогами, а також уточнено підписи контекстного меню",
+    "🔌 Повна підтримка 3ds Max 2014–2027: оновлено всі скрипти інтеграції для стабільної роботи на .NET Framework 4.8, .NET 8 та .NET 10 (3ds Max 2027), додано fallback на Standardmaterial у PBR-конструкторі для 3ds Max 2014–2016 і покращено пошук 3dsmaxbatch.exe на нестандартних дисках",
+    "🖼️ Чіткіший UI та стабільність: усунено розмиття логотипа у вікнах активації, привітання, оновлення й «Про програму» (HiDPI-рендер), виправлено стилі випадаючих списків у Dark/Light темах, усунено краш DirectML/Pillow під час паралельного AI-пошуку та посилено захист ліцензії"
   ],
   "changelog_en": [
-    "📍 Show Location in Catalog: right-clicking any file (from global search, tags, Favorites, or Project Kit) expands the folder tree, navigates straight to the file, and highlights both the folder and asset card with a smooth pulse animation; when identical files exist in multiple catalogs, a picker dialog lets you choose which location to reveal",
-    "✨ Modernized UI & Smooth Animations (Dark / Light): floating Toast notifications, animated Project Kit expand/collapse, menu/dialog/thumbnail fade-ins, shimmer loading bar, reorganized top MenuBar, and crisp vector SVG chevrons across all dropdowns and spinboxes",
-    "🏷️ Combined Tag Icon Picker: vibrant 3D emojis on top paired with 138 colored 24×24 PNG icons across 14 categories and live search below inside tag Create/Rename dialogs, automatically tinted to each tag's color and active theme",
-    "⚡ Memory & Performance Optimization: bounded LRU thumbnail cache, cached SVG icons, directory mtime caching for unpaired-file detection for smoother scrolling on large libraries, and condition-synchronized background thumbnail loading with zero idle CPU polling",
-    "🔌 3ds Max Bridge, Batch Preview & Generators: fixed PyQt6 cross-thread import/merge callbacks, .obj/.3ds/.stl/.dae imports, V-Ray 5–7 HDRIMapName support, Corona Legacy roughness inversion & OpenGL normal flipgreen in PBR, lossless PNG/TIFF/TGA/WebP output (no double WebP compression with watermarks), V-Ray → Corona roughness conversion, Read-Only-safe studio installation, isolated Word COM, and HDR/EXR tonemapping",
-    "🌍 Localization (UK / EN): full 1:1 translation audit, localized updater error dialogs, and refined default tag naming"
+    "🧠 Offline AI Visual Search (CLIP / ONNX): find visually similar 3D models, materials, and textures by reference image (Drag & Drop, Ctrl+V, or directly from any gallery card); built-in indexer with NVIDIA RTX GPU (DirectML) acceleration and CPU support, non-modal background indexing, selectable result limits (20–2000), and persistent preferences",
+    "📄 Built-in PDF Catalog Exporter: generate clean PDF catalogs with thumbnails and filenames from any folder, tag, or active viewport; A4/A3 Portrait/Landscape layouts, Dark/Light page themes, automatic compression to a target MB limit, and ordered hierarchical export across subfolders/subtags (single sectioned PDF or separate files)",
+    "🏷️ Enhanced Tag & Folder Trees: added 'Show files from subtags' toggle and 'Apply to subtags' action to the tag tree context menu (matching folder tree behavior), along with refined subfolder context labels",
+    "🔌 Full Autodesk 3ds Max 2014–2027 Support: updated all integration scripts with safe .NET assembly preloading for .NET Framework 4.8, .NET 8, and .NET 10 (3ds Max 2027), added Standardmaterial fallback in the PBR builder for 3ds Max 2014–2016, and improved nested Registry discovery of 3dsmaxbatch.exe",
+    "🖼️ Crisp HiDPI UI & Stability Fixes: replaced blurry 16px ICO logos with crisp HiDPI rounded logos across Activation, Welcome, Update, and About dialogs, fixed QComboBox popup styling in Dark/Light themes, resolved DirectML/Pillow crash during concurrent AI search & indexing, and hardened license security"
   ]
 }

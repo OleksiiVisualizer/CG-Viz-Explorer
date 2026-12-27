@@ -1,151 +1,115 @@
 <div align="center">
-  <h1>🎨 CG-Viz Explorer </h1>
-  <p><b>The ultimate 3D asset manager for 3ds Max | Потужний та швидкий менеджер 3D-асетів</b></p>
+  <h1>🚀 CG-Viz Explorer <code>v0.2.1</code></h1>
   <p>
-    <a href="#english-version-">🇬🇧 English</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#українська-версія-">🇺🇦 Українська</a>
+    <b>Професійний менеджер 3D-асетів, матеріалів та текстур із прямою інтеграцією в Autodesk 3ds Max (2014–2027)</b><br>
+    <i>Professional 3D Asset, Material &amp; Texture Manager for ArchViz &amp; 3D Artists</i><br>
+    <i>Останнє оновлення / Last updated: 27.12.2026</i>
+  </p>
+  <p>
+    <a href="#-про-програму">🇺🇦 Українська</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#-english-overview">🇬🇧 English</a>
   </p>
   <p>
     <a href="https://t.me/CG_Viz_Explorer"><img src="https://img.shields.io/badge/Telegram_Channel-@CG__Viz__Explorer-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
     <a href="https://t.me/CG_VIZ_Explorer_BOT"><img src="https://img.shields.io/badge/Support_Bot-@CG__VIZ__Explorer__BOT-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot"></a>
-    <img src="https://img.shields.io/badge/3ds_Max-2014_--_2026-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="3ds Max 2014-2026">
+    <img src="https://img.shields.io/badge/%D0%92%D0%B8%D0%B4%D0%B0%D1%87%D0%B0_%D0%BB%D1%96%D1%86%D0%B5%D0%BD%D0%B7%D1%96%D0%B9-%D0%A2%D0%B8%D0%BC%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE_%D0%BF%D1%80%D0%B8%D0%B7%D1%83%D0%BF%D0%B8%D0%BD%D0%B5%D0%BD%D0%BE-FF9800?style=for-the-badge" alt="License Status">
     <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
   </p>
 </div>
 
-<br>
+---
+
+> ⚠️ **УВАГА / NOTICE:**  
+> На даний момент роздача та видача нових ліцензійних ключів **тимчасово не проводиться** (проєкт перебуває у режимі закритого тестування). Слідкуйте за анонсами в офіційному [Telegram-каналі](https://t.me/CG_Viz_Explorer), щоб дізнатися про відкриття доступу.  
+> *At the moment, new license keys are **not being distributed** (closed testing phase). Follow our [Telegram channel](https://t.me/CG_Viz_Explorer) for future availability updates.*
 
 ---
 
-# English Version 🇬🇧
+## 🇺🇦 Про програму
 
-## 🌟 About the Project
-**CG-Viz Explorer** is a high-performance tool for cataloging, managing, and utilizing your 3D library. From 3D models, archives, and `.mat` libraries to scripts, documents, IES lights, and heavy HDRI maps — everything is structured and directly connected to **Autodesk 3ds Max (2014–2026)**.
+**CG-Viz Explorer (v0.2.1 від 27.12.2026)** — це сучасний та швидкий провідник для 3D-візуалізаторів, розроблений для миттєвої навігації бібліотеками 3D-моделей, матеріалів (`.mat`), HDRI-карт, текстур, IES-профілів та документів із прямою інтеграцією в **3ds Max (2014–2027)**, офлайн AI-пошуком схожих моделей по фото, експортом PDF-каталогів, фоновим пакетним рендером прев'ю та вбудованими студійними генераторами текстур.
 
-## ✨ Key Features
+### 🆕 Що нового у v0.2.1
 
-- **📦 Instant Cataloging & Multi-Viewport:** Seamlessly browse 3D models (`.max`, `.fbx`, `.obj`), archives (`.zip`, `.rar`, `.7z`), materials (`.mat`), IES lights, textures, documents, videos, and audio across **1 / 2 / 4 viewport panes** with automatic preview pairing and orphan-file detection.
-- **📷 Batch & Interactive Live 3D Preview Renderer:** Headless preview rendering via `3dsmaxbatch.exe` (**3ds Max 2022–2026+**) without opening the 3ds Max UI — supports **Corona / V-Ray CPU & GPU**, custom `.max` scenes with automatic camera scanning, live interactive preview (`384–640 px`), multi-angle shots, **Clay / Wireframe** modes, transparent alpha backgrounds, custom presets, ETA, resume/retry queue, and auto-tagging.
-- **🔌 Deep 3ds Max Integration (2014–2026):** One-click merge & Drag-and-Drop of archives/models into the scene with post-import cleanup, **CG-Viz Smart Relink**, **CG-Viz Collect Assets**, and a built-in `.mat` material rollout with studio preview rendering.
-- **🏷️ Smart Organization:** Hierarchical tag tree with 3D emojis, multi-project **Project Kit (🎯)** with auto-clear on exit, **Favorites (⭐)**, and instant global search.
-- **👁️ Built-in Viewers & Players:** Fullscreen 360° HDRI/EXR viewer with exposure control, HD IES photometric viewer, PDF/DOCX/DOC/RTF/TXT document viewer & editor, plus audio and video players.
-- **🛠️ Built-in Studio CG Tools:**
-  - **Studio PBR Map Generator:** 7 independent maps including true **16-bit Displacement**, 3D sphere preview, surface/engine presets, and one-click **Build in 3ds Max**.
-  - **Seamless Texture Studio:** Interactive Crop & straightening, *Smooth 2-Pass / Smart Seam / Multiband* algorithms, 8 presets, 2D tiling, 3D sphere preview, and one-click **Save ➔ PBR**.
-  - **HDRI/EXR Optimizer & Batch Image Converter** with full Unicode path support.
-- **🖥️ Modern UI & Updates:** Dark and Light themes, smooth animations, and background GitHub auto-updates.
+* 🧠 **Вбудований AI візуальний пошук по фото (CLIP / ONNX — повністю офлайн):**
+  * Пошук візуально схожих 3D-моделей, матеріалів і текстур за будь-яким референсом (перетягування, вибір файлу, вставка зі скріншота `Ctrl+V` або пошук схожих напряму з картки в галереї).
+  * Вбудований індексатор бібліотеки з автоматичним визначенням заліза: максимальна швидкість на відеокартах **NVIDIA RTX (DirectML GPU)** та підтримка індексації на **CPU** на будь-якому ПК.
+  * Немодальне вікно — можна повноцінно користуватися програмою під час індексації (із захистом від відкриття дублікатів вікна), швидкою зупинкою, очищенням видалених файлів, пошуком по всій бібліотеці, поточній папці або тегах, вибором кількості результатів (`20–2000`) та автоматичним збереженням усіх обраних папок і параметрів.
+* 📄 **Вбудований експорт PDF-каталогів:**
+  * Створення акуратних PDF-каталогів із мініатюрами та назвами файлів прямо з дерева каталогів, дерева тегів або поточного в'юпорта.
+  * Гнучкі налаштування: формати `A4 / A3` (книжкова та альбомна орієнтація), світла/темна тема сторінки, вибір кількості колонок, якості фото та автостиснення під заданий ліміт у МБ.
+  * Підтримка послідовного експорту по дереву підкаталогів і підтегів (в один PDF із заголовками розділів або в окремі PDF-файли для кожної підпапки/підтегу).
+* 🏷️ **Оновлена навігація в дереві тегів і каталогів:**
+  * У дереві тегів додано перемикач **«Відображати файли з підтегів»** та дію **«Застосувати до підтегів»** (за аналогією з деревом каталогів), а також уточнено підписи контекстного меню.
+* 🔌 **Розширена підтримка 3ds Max 2014–2027:**
+  * Оновлено всі скрипти інтеграції (`Listener`, `Macro`, `Smart Relink`, `Collect Assets`) для стабільної роботи на **.NET Framework 4.8**, **.NET 8** та **.NET 10 (3ds Max 2027)**.
+  * Додано fallback на `Standardmaterial` у PBR-конструкторі для **3ds Max 2014–2016** та виправлено пошук `3dsmaxbatch.exe` через вкладені гілки реєстру на нестандартних дисках.
+* 🔒 **Стабільність, безпека та чіткіший UI:**
+  * Усунено розмиття логотипа у вікнах активації, привітання, оновлення й «Про програму» (HiDPI-рендер), виправлено краш DirectML/Pillow при паралельному AI-пошуку, покращено відображення випадаючих списків у темній і світлій темах, посилено захист ліцензування та проведено модульну реорганізацію проєкту.
 
-## 🚀 How to Install and Run (.exe)
+### ✨ Основні можливості
 
-This software is distributed as a ready-to-use standalone `.exe` file (Portable). You don't need to install Python or any additional libraries.
-
-1. Go to the **[Releases](../../releases)** section on this GitHub page.
-2. Download the latest **`CG-Viz Explorer.exe`** file.
-3. Place it into any convenient folder (e.g., `D:\CG-Viz Explorer\`).
-4. Run **`CG-Viz Explorer.exe`**.
-
-> **⚠️ Note for Windows Users:**
-> Since this app does not have a commercial digital certificate, *Windows SmartScreen* or your antivirus might display a warning during the first launch.  
-> Click **"More info"** ➜ **"Run anyway"**. It is completely safe.
-
-## 📖 Quick Start
-
-1. **Add Library:** Click the `✚` button on the left panel (or press `Ctrl + N`) to add your asset folders.
-2. **3ds Max Integration:** Open **Settings ➜ General** (or the **Tools** menu) and install the 3ds Max scripts. This enables two-way integration, toolbar tools, and one-click merging.
-3. **Generate Cache & Previews:** Use **⚡ Pre-caching heavy assets** for fast browsing of HDRI/IES libraries, or **📷 Batch 3D Preview Renderer** to render missing thumbnails for archives and 3D models in the background.
-
-## ⌨️ Shortcuts
-- `Space` / `Double Click` — Quick file preview (Overlay, Video, Document).
-- `F` — Add/remove from **Favorites ⭐**.
-- `P` — Add/remove from active **Project Kit 🎯**.
-- `T` — Open **Manage Tags 🏷**.
-- `Ctrl + F` — Instant focus to the search bar.
-- `Ctrl + C` — Copy selected file paths (EN / UK layout-independent).
-- `Ctrl + N` — Add a new folder to the catalog.
-- `F5` — Refresh the current folder.
-- `Ctrl + P` — Open application settings.
-- `Alt + F4` — Exit the application.
-
-## 🌍 Localization
-The application supports two interface languages:
-- 🇬🇧 English
-- 🇺🇦 Ukrainian  
-*You can change the language in Settings (`Settings -> General`).*
-
-## 👨‍💻 Author & License
-Developed to streamline the daily routine of 3D visualizers.  
-Distributed under a Proprietary Commercial License. **All rights reserved.**  
-A valid license key is required to use the software.
-
-> ⚠️ **Notice:** New license distribution is currently paused (closed testing phase). Follow [@CG_Viz_Explorer](https://t.me/CG_Viz_Explorer) for updates. Existing license holders can manage devices and contact support via [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT).
-
-*Built to speed up your 3D workflow! 🎨*
-
-<br><br>
+* 🔌 **Пряма інтеграція з 3ds Max (2014–2027):**
+  * Відправка архівів (`.zip`, `.rar`, `.7z`) та прямий мердж `.max`-файлів у активне вікно 3ds Max в один клік, із гнучкою пост-обробкою при імпорті (автогрупування, шари, центр координат, очищення камер/світла/анімацій, автоперейменування).
+  * **Пакетний та інтерактивний Live-рендер 3D-прев'ю** через фоновий `3dsmaxbatch.exe` (Corona, V-Ray CPU/GPU, власні `.max`-сцени з автопошуком камер, Clay/Wireframe, 4 фони включно з альфа-каналом, адаптивний водяний знак, ETA, продовження черги та автотегування).
+  * **CG-Viz Smart Relink:** менеджер текстур, `MultiTexture`, IES-профілів і проксі (*Corona, V-Ray, FStorm, Arnold, Redshift, Octane, OSL*) із таблицею `Файл | Тип | Старий шлях`, прев'ю дублікатів та підтримкою `Undo`.
+  * **CG-Viz Collect Assets:** розумне сортування по папках (`Textures`, `HDRI`, `IES`, `Proxy`, `LUT`, `Materials`), ізольований збір із виділених об'єктів за `MatID`, архівація `.zip/.rar/.7z` (3 рівні стиснення), перейменування текстур, транслітерація та автозвіт `_Info.txt`.
+  * Єдина категорія **`CG-Viz Explorer`** у тулбарі 3ds Max для всіх 5 інструментів та тиха автосинхронізація скриптів й іконок.
+* 🧠 **AI-пошук та PDF-каталоги:**
+  * Офлайн AI візуальний пошук схожих моделей, матеріалів і текстур (CLIP / ONNX, NVIDIA RTX GPU / CPU) та вбудований експорт PDF-каталогів по дереву папок, тегів або поточному в'юпорту з автостисненням.
+* 🎨 **Повний цикл роботи з матеріалами (`.mat`) і текстурами:**
+  * Панель-роллаут у 3ds Max для експорту матеріалів із текстурами (`Maps/`), швидкого накладання `.mat` на виділені об'єкти та 3D-рендеру прев'ю через *Corona Renderer* (*ShaderBall, Fabric, Parquet*).
+  * Студійний **PBR-генератор** (7 карт, справжній **16-bit Displacement**, 4 режими прев'ю з 3D-сферою, пресети поверхонь і збірка в 3ds Max в 1 клік) та **генератор безшовних текстур Seamless Studio** (*Crop, Smooth 2-Pass, Smart Seam Min-Cut, Multiband*, 8 пресетів, перехід *«Зберегти ➔ PBR»*).
+  * Пакетний оптимізатор HDRI/EXR, 360°-перегляд панорам із регулюванням експозиції, HD-рендер IES-профілів, конвертер зображень із підтримкою кириличних шляхів та вбудований перегляд/редагування документів (PDF, DOCX, DOC, RTF, TXT).
+* 🗂️ **Розумна організація бібліотеки:**
+  * Мульти-в'юпорт (**1 / 2 / 4 панелі**), мультипроєктний підбір (**Project Kit 🎯** з автоочисткою при виході), вкладка **Улюблене (⭐)**, дерево папок і тегів із 3D-емодзі та 138 PNG-іконками, перемикачами підпапок/підтегів, лічильниками файлів, швидким переходом до розташування файлу в каталозі, переприв'язкою переміщених каталогів і гарячими клавішами незалежно від розкладки (`Space`, `F`, `P`, `T`, `Ctrl+F`, `Ctrl+C`).
+  * Автоматичне зв'язування `.max`, архівів і `.mat`-файлів із прев'ю, бейджі форматів на картках, виявлення непарних файлів (⚠️) та зручний Drag & Drop.
+* 🖥️ **Сучасний інтерфейс:**
+  * Темна (Dark) і світла (Light) теми оформлення, плавні анімації інтерфейсу та Toast-сповіщення, повна українська та англійська локалізація, вбудовані аудіо/відеоплеєри та фонова система автооновлення через GitHub.
 
 ---
 
-<br><br>
+## 🔑 Статус ліцензування та Підтримка
 
-# Українська Версія 🇺🇦
+* ⛔ **Отримання ліцензії:** На даний момент нові ліцензії **не роздаються**. Якщо ви вже є власником активного ключа, ви можете керувати прив'язкою своїх пристроїв, перевіряти статус підписки та звертатися до техпідтримки через нашого бота.
+* 📢 **Офіційний Telegram-канал (новини, оновлення, релізи):** https://t.me/CG_Viz_Explorer
+* 🤖 **Telegram-бот (керування активною ліцензією, скидання ПК та техпідтримка):** [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT)
 
-## 🌟 Про програму
-**CG-Viz Explorer** — це швидкий та сучасний інструмент для каталогізації, управління й використання вашої 3D-бібліотеки. Від 3D-моделей, архівів і `.mat`-бібліотек до скриптів, документів, IES-світильників та важких HDRI-карт — усе структуровано й напряму інтегровано з **Autodesk 3ds Max (2014–2026)**.
+---
 
-## ✨ Основні можливості
+## 🇬🇧 English Overview
 
-- **📦 Миттєва каталогізація та мульти-в'юпорт:** Зручний перегляд 3D-моделей (`.max`, `.fbx`, `.obj`), архівів (`.zip`, `.rar`, `.7z`), матеріалів (`.mat`), IES-профілів, текстур, документів, відео та аудіо у **1 / 2 / 4 панелях** з автоматичним зв'язуванням прев'ю та пошуком непарних файлів.
-- **📷 Пакетний та інтерактивний Live-рендер 3D-прев'ю:** Фонова генерація прев'ю через `3dsmaxbatch.exe` (**3ds Max 2022–2026+**) без відкриття вікна 3ds Max — підтримка **Corona / V-Ray CPU та GPU**, власних `.max`-сцен з автоскануванням камер, живий Live-перегляд (`384–640 px`), мультикамера, режими **Сірмат (Clay) / Сітка (Wireframe)**, прозорий фон (Alpha), пресети, ETA, продовження черги й автотегування.
-- **🔌 Глибока інтеграція з 3ds Max (2014–2026):** Додавання архівів і моделей у сцену в 1 клік або через Drag-and-Drop із пост-обробкою, **CG-Viz Smart Relink**, **CG-Viz Collect Assets** та вбудована панель роботи з `.mat`-матеріалами.
-- **🏷️ Розумна організація:** Ієрархічне дерево тегів із 3D-емодзі, мультипроєктний підбір **Project Kit (🎯)** з автоочисткою при виході, **Обране (⭐)** та миттєвий глобальний пошук.
-- **👁️ Вбудовані переглядачі та плеєри:** Повноекранний 360°-перегляд HDRI/EXR із контролем експозиції, HD-рендер IES-профілів, перегляд і редагування PDF/DOCX/DOC/RTF/TXT, а також аудіо- й відеоплеєри.
-- **🛠️ Вбудовані студійні CG-Інструменти:**
-  - **Студійний генератор PBR-карт:** 7 незалежних карт зі справжнім **16-bit Displacement**, прев'ю на 3D-сфері, пресети поверхонь і рушіїв та збірка в 3ds Max в 1 клік.
-  - **Генератор безшовних текстур (Seamless Studio):** інтерактивний Crop і вирівнювання, алгоритми *Smooth 2-Pass / Smart Seam / Multiband*, 8 пресетів, 2D-тайлінг, 3D-сфера та перехід **«Зберегти ➔ PBR»**.
-  - **Оптимізатор HDRI/EXR та масовий конвертер зображень** із підтримкою кириличних шляхів.
-- **🖥️ Сучасний UI та автооновлення:** Темна й світла теми, плавні анімації інтерфейсу та фонова перевірка оновлень через GitHub.
+**CG-Viz Explorer (v0.2.1 — Dec 27, 2026)** is a high-performance asset manager designed for 3D artists and architectural visualizers. It streamlines organizing 3D models, `.mat` libraries, PBR textures, IES lights, documents, and HDRI maps while providing a direct bridge to **Autodesk 3ds Max (2014–2027)**, offline AI visual similarity search, built-in PDF catalog export, a headless batch & live 3D preview renderer, and studio texture generators.
 
-## 🚀 Як встановити та запустити (.exe)
+### 🆕 What's New in v0.2.1
 
-Програма розповсюджується у вигляді готового автономного `.exe` файлу (Portable). Вам не потрібно встановлювати Python чи додаткові бібліотеки.
+* 🧠 **Built-in Offline AI Visual Search (CLIP / ONNX):**
+  * Find visually similar 3D models, materials, and textures by reference image (Drag & Drop, file picker, clipboard screenshot paste `Ctrl+V`, or directly from any gallery card).
+  * Built-in library indexer with automatic hardware detection: maximum indexing speed on **NVIDIA RTX GPUs (DirectML)** plus full **CPU** support on any PC.
+  * Non-modal window (continue working in the app while indexing, with single-instance protection), responsive stop/cleanup of deleted entries, scope filtering (entire library, current folder, or tags), selectable result limit (`20–2000`), and persistent folder/filter preferences.
+* 📄 **Built-in PDF Catalog Exporter:**
+  * Export clean PDF catalogs with thumbnails and filenames directly from the folder tree, tag tree, or active viewport.
+  * Configurable page size & orientation (`A4 / A3`, Portrait/Landscape), Dark/Light page themes, column count, image quality, and automatic file-size compression to a target MB limit.
+  * Ordered hierarchical export across subfolders and subtags (combined into one sectioned PDF or split into separate PDFs per subfolder/subtag).
+* 🏷️ **Enhanced Tag & Folder Tree Controls:**
+  * Added **Show files from subtags** and **Apply to subtags** options to the tag tree context menu (matching folder tree behavior), along with refined subfolder context labels.
+* 🔌 **Expanded Autodesk 3ds Max 2014–2027 Support:**
+  * Updated all 3ds Max scripts (`Listener`, `Macro`, `Smart Relink`, `Collect Assets`) with safe `.NET` assembly preloading for **.NET Framework 4.8**, **.NET 8**, and **.NET 10 (3ds Max 2027)**.
+  * Added `Standardmaterial` fallback in the PBR material builder for **3ds Max 2014–2016** and fixed nested Registry discovery of `3dsmaxbatch.exe` on non-default drives.
+* 🔒 **Stability, Security & Crisp HiDPI UI:**
+  * Replaced blurry 16px ICO logos with crisp HiDPI rounded logos across Activation, Welcome, Update, and About dialogs, fixed DirectML/Pillow thread-safety crash during concurrent AI search & indexing, fixed QComboBox popup styling in Dark/Light themes, hardened license validation, and reorganized the codebase into clean modules.
 
-1. Перейдіть у розділ **[Releases](../../releases)** на цій сторінці GitHub.
-2. Завантажте останній файл **`CG-Viz Explorer.exe`**.
-3. Перемістіть його в будь-яку зручну папку (наприклад, `D:\CG-Viz Explorer\`).
-4. Запустіть **`CG-Viz Explorer.exe`**.
+### ✨ Key Features
 
-> **⚠️ Примітка для користувачів Windows:**
-> Оскільки програма не має комерційного цифрового підпису, *Windows SmartScreen* або антивірус можуть показати попередження під час першого запуску.  
-> Натисніть **«Докладніше» (More info)** ➜ **«Виконати в будь-якому випадку» (Run anyway)**. Це абсолютно безпечно.
+* 🔌 **One-Click 3ds Max Bridge (2014–2027):** Unpack archives (`.zip`, `.rar`, `.7z`) or merge `.max` files directly into your active 3ds Max session with post-import cleanup; **Batch & Live 3D Preview Renderer** via `3dsmaxbatch.exe` (Corona, V-Ray CPU/GPU, custom `.max` scenes with camera scanning, Clay/Wireframe, 4 backgrounds including alpha transparency, adaptive watermark, ETA & auto-tagging); **CG-Viz Smart Relink** (`File | Type | Old Path` table, *Corona, V-Ray, FStorm, Arnold, Redshift, Octane, OSL*, `MultiTexture`, IES & proxies, duplicate picker); **CG-Viz Collect Assets** (smart folder sorting, `MatID`-accurate selected-objects isolation, `.zip/.rar/.7z` archiver with compression presets, texture renaming, transliteration, auto `_Info.txt`); and a unified **`CG-Viz Explorer`** toolbar category for all 5 tools.
+* 🧠 **AI Visual Search & PDF Catalogs:** Offline CLIP/ONNX visual similarity search (NVIDIA RTX GPU / CPU) and built-in PDF catalog exporter for folders, tags, and viewports with automatic compression.
+* 🎨 **Full Material (`.mat`) & Texture Suite:** Built-in 3ds Max rollout to fetch/apply `.mat` libraries and render studio previews via *Corona Renderer* (*ShaderBall, Fabric, Parquet*), paired with the **Studio PBR Map Generator** (7 maps, true 16-bit Displacement, 3D Sphere preview, one-click 3ds Max material assembly), **Seamless Texture Studio** (*Crop, Smooth 2-Pass, Smart Seam Min-Cut, Multiband*, 8 presets, one-click *Save ➔ PBR*), batch image converter with Unicode path support, HDRI resizer & 360° panorama viewer with exposure control, IES photometric viewer, and built-in document viewers/editors (PDF, DOCX, DOC, RTF, TXT).
+* 🗂️ **Smart Library Organization:** Multi-viewport layouts (**1 / 2 / 4 panes**), multi-project **Project Kit (🎯)** with per-project auto-clear on exit, **Favorites (⭐)**, folder and multi-level tag trees with 3D emojis + 138 PNG icons, subfolder/subtag toggles and optional item counters, animated **Locate in Catalog**, moved-folder relinking, layout-independent hotkeys (`Space`, `F`, `P`, `T`, `Ctrl+F`, `Ctrl+C`), automatic preview pairing, format badges, orphan file detection (⚠️), and seamless Drag & Drop.
+* 🖥️ **Modern Interface:** Dark & Light themes, smooth UI animations & toast notifications, full Ukrainian & English localization, built-in audio/video players, and background GitHub auto-updates.
 
-## 📖 Швидкий старт
+### 🔗 Official Links & Licensing
 
-1. **Додавання бібліотеки:** Натисніть кнопку `✚` на лівій панелі (або `Ctrl + N`), щоб додати папки з 3D-асетами.
-2. **Інтеграція з 3ds Max:** У **Налаштуваннях ➜ Загальні** (або в меню **«Інструменти»**) встановіть скрипти для 3ds Max — після цього запрацює двосторонній зв'язок та інструменти на панелі 3ds Max.
-3. **Кеш і прев'ю:** Використовуйте **⚡ Пре-кешування важких асетів** для миттєвого перегляду HDRI/IES або **📷 Пакетний рендер 3D-прев'ю** для фонового створення мініатюр архівів і моделей.
+* ⚠️ **License Availability:** New licenses are **currently not being distributed**. Existing license holders can manage their bound devices and contact support via our Telegram bot.
+* 📢 **Telegram Channel:** [t.me/CG_Viz_Explorer](https://t.me/CG_Viz_Explorer)
+* 🤖 **License & Support Bot:** [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT)
 
-## ⌨️ Гарячі клавіші
-- `Пробіл` / `Подвійний клік` — Швидкий перегляд файлу (Оверлей, Відео, Документ).
-- `F` — Додати/прибрати з **Обраного ⭐**.
-- `P` — Додати/прибрати з активного **проєкту 🎯**.
-- `T` — Відкрити **вікно тегів 🏷**.
-- `Ctrl + F` — Миттєвий фокус у рядок пошуку.
-- `Ctrl + C` — Копіювання шляхів (працює на EN / UK розкладках).
-- `Ctrl + N` — Додати нову папку до каталогу.
-- `F5` — Оновити вміст поточної папки.
-- `Ctrl + P` — Відкрити налаштування програми.
-- `Alt + F4` — Вийти.
-
-## 🌍 Локалізація
-Програма підтримує дві мови інтерфейсу:
-- 🇺🇦 Українська
-- 🇬🇧 English (Англійська)  
-*Змінити мову можна в Налаштуваннях (`Налаштування -> Загальні`).*
-
-## 👨‍💻 Автор та Ліцензія
-Розроблено для оптимізації рутини 3D-візуалізаторів.  
-Поширюється за пропрієтарною комерційною ліцензією. **Усі права захищені.**  
-Для використання програми потрібен дійсний ліцензійний ключ.
-
-> ⚠️ **Увага:** Видача нових ліцензійних ключів тимчасово призупинена (закрите тестування). Слідкуйте за новинами в [@CG_Viz_Explorer](https://t.me/CG_Viz_Explorer). Власники активних ключів можуть керувати пристроями та звертатися в підтримку через [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT).
-
-*Створено для прискорення вашого 3D workflow! 🎨*
+<img width="1024" height="1024" alt="CG_Viz_icon" src="https://github.com/user-attachments/assets/67a611b4-c02f-40f0-9418-1d8b86244623" />

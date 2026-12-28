@@ -11,16 +11,17 @@
   <p>
     <a href="https://t.me/CG_Viz_Explorer"><img src="https://img.shields.io/badge/Telegram_Channel-@CG__Viz__Explorer-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
     <a href="https://t.me/CG_VIZ_Explorer_BOT"><img src="https://img.shields.io/badge/Support_Bot-@CG__VIZ__Explorer__BOT-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot"></a>
-    <img src="https://img.shields.io/badge/%D0%92%D0%B8%D0%B4%D0%B0%D1%87%D0%B0_%D0%BB%D1%96%D1%86%D0%B5%D0%BD%D0%B7%D1%96%D0%B9-%D0%A2%D0%B8%D0%BC%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE_%D0%BF%D1%80%D0%B8%D0%B7%D1%83%D0%BF%D0%B8%D0%BD%D0%B5%D0%BD%D0%BE-FF9800?style=for-the-badge" alt="License Status">
+    <a href="https://t.me/CG_VIZ_Explorer_BOT"><img src="https://img.shields.io/badge/Free_License-6_Months_(until_01.06.2027)-2EA44F?style=for-the-badge" alt="Free License 6 Months"></a>
     <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
   </p>
 </div>
 
 ---
 
-> ⚠️ **УВАГА / NOTICE:**  
-> На даний момент роздача та видача нових ліцензійних ключів **тимчасово не проводиться** (проєкт перебуває у режимі закритого тестування). Слідкуйте за анонсами в офіційному [Telegram-каналі](https://t.me/CG_Viz_Explorer), щоб дізнатися про відкриття доступу.  
-> *At the moment, new license keys are **not being distributed** (closed testing phase). Follow our [Telegram channel](https://t.me/CG_Viz_Explorer) for future availability updates.*
+> 🎁 **БЕЗКОШТОВНИЙ ТЕСТОВИЙ ДОСТУП / FREE 6-MONTH TEST LICENSE:**  
+> До **01.06.2027** ліцензія **CG-Viz Explorer** видається **безкоштовно на пів року (6 місяців)** для відкритого тестування — **1 ключ на 1 Telegram-акаунт** (до 2 ПК на один ключ).  
+> **Як отримати ключ:** перейдіть у бот [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT) → натисніть кнопку **«💬 Техпідтримка»** → напишіть повідомлення, що бажаєте отримати доступ на тестування.  
+> *Until **01.06.2027**, **CG-Viz Explorer** licenses are issued **free for 6 months** for testing — **1 key per Telegram account** (up to 2 PCs). To get a key, open [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT), tap **«💬 Техпідтримка»** (Support), and send a request message.*
 
 ---
 
@@ -68,11 +69,12 @@
 
 ---
 
-## 🔑 Статус ліцензування та Підтримка
+## 🔑 Ліцензування та Підтримка
 
-* ⛔ **Отримання ліцензії:** На даний момент нові ліцензії **не роздаються**. Якщо ви вже є власником активного ключа, ви можете керувати прив'язкою своїх пристроїв, перевіряти статус підписки та звертатися до техпідтримки через нашого бота.
-* 📢 **Офіційний Telegram-канал (новини, оновлення, релізи):** https://t.me/CG_Viz_Explorer
-* 🤖 **Telegram-бот (керування активною ліцензією, скидання ПК та техпідтримка):** [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT)
+* 🎁 **Отримання ліцензії (відкрите тестування):** До **01.06.2027** ліцензійний ключ видається **безкоштовно на 6 місяців** (**1 ключ на 1 Telegram-акаунт**, активація до 2 ПК). Щоб отримати доступ, перейдіть у бот [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT), натисніть кнопку **«💬 Техпідтримка»** та напишіть повідомлення. Через цього ж бота можна прив'язати ключ, перевіряти статус ліцензії, скидати пристрої та завантажувати актуальну версію.
+* 📢 **Офіційний Telegram-канал (новини, оновлення, релізи):** [t.me/CG_Viz_Explorer](https://t.me/CG_Viz_Explorer)
+* 💬 **Чат спільноти (обговорення, відгуки та пропозиції):** [t.me/CG_VIZ_Explorer_Chat](https://t.me/CG_VIZ_Explorer_Chat)
+* 🤖 **Telegram-бот (отримання ключа, керування ліцензією, скидання ПК та техпідтримка):** [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT)
 
 ---
 
@@ -108,8 +110,9 @@
 
 ### 🔗 Official Links & Licensing
 
-* ⚠️ **License Availability:** New licenses are **currently not being distributed**. Existing license holders can manage their bound devices and contact support via our Telegram bot.
+* 🎁 **Free Test License:** Until **01.06.2027**, licenses are issued **free for 6 months** (**1 key per Telegram account**, up to 2 PCs). To request your key, open [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT), tap **«💬 Техпідтримка»** (Support), and send a message. You can also bind your key, check license status, reset bound PCs, and download the latest version right in the bot.
 * 📢 **Telegram Channel:** [t.me/CG_Viz_Explorer](https://t.me/CG_Viz_Explorer)
+* 💬 **Community Chat:** [t.me/CG_VIZ_Explorer_Chat](https://t.me/CG_VIZ_Explorer_Chat)
 * 🤖 **License & Support Bot:** [@CG_VIZ_Explorer_BOT](https://t.me/CG_VIZ_Explorer_BOT)
 
 <img width="1024" height="1024" alt="CG_Viz_icon" src="https://github.com/user-attachments/assets/67a611b4-c02f-40f0-9418-1d8b86244623" />

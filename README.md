@@ -1,9 +1,9 @@
 <div align="center">
-  <h1>🚀 CG-Viz Explorer <code>v0.2.1</code></h1>
+  <h1>🚀 CG-Viz Explorer <code>v0.2.2</code></h1>
   <p>
     <b>Професійний менеджер 3D-асетів, матеріалів та текстур із прямою інтеграцією в Autodesk 3ds Max (2014–2027)</b><br>
     <i>Professional 3D Asset, Material &amp; Texture Manager for ArchViz &amp; 3D Artists</i><br>
-    <i>Останнє оновлення / Last updated: 27.12.2026</i>
+    <i>Останнє оновлення / Last updated: 30.12.2026</i>
   </p>
   <p>
     <a href="#-про-програму">🇺🇦 Українська</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#-english-overview">🇬🇧 English</a>
@@ -27,25 +27,25 @@
 
 ## 🇺🇦 Про програму
 
-**CG-Viz Explorer (v0.2.1 від 27.12.2026)** — це сучасний та швидкий провідник для 3D-візуалізаторів, розроблений для миттєвої навігації бібліотеками 3D-моделей, матеріалів (`.mat`), HDRI-карт, текстур, IES-профілів та документів із прямою інтеграцією в **3ds Max (2014–2027)**, офлайн AI-пошуком схожих моделей по фото, експортом PDF-каталогів, фоновим пакетним рендером прев'ю та вбудованими студійними генераторами текстур.
+**CG-Viz Explorer (v0.2.2 від 30.12.2026)** — це сучасний та швидкий провідник для 3D-візуалізаторів, розроблений для миттєвої навігації бібліотеками 3D-моделей, матеріалів (`.mat`), HDRI-карт, текстур, IES-профілів та документів із прямою інтеграцією в **3ds Max (2014–2027)**, офлайн AI-пошуком схожих моделей по фото, експортом PDF-каталогів, фоновим пакетним рендером прев'ю та вбудованими студійними генераторами текстур.
 
-### 🆕 Що нового у v0.2.1
+### 🆕 Що нового у v0.2.2
 
-* 🧠 **Вбудований AI візуальний пошук по фото (CLIP / ONNX — повністю офлайн):**
-  * Пошук візуально схожих 3D-моделей, матеріалів і текстур за будь-яким референсом (перетягування, вибір файлу, вставка зі скріншота `Ctrl+V` або пошук схожих напряму з картки в галереї).
-  * Вбудований індексатор бібліотеки з автоматичним визначенням заліза: максимальна швидкість на відеокартах **NVIDIA RTX (DirectML GPU)** та підтримка індексації на **CPU** на будь-якому ПК.
-  * Немодальне вікно — можна повноцінно користуватися програмою під час індексації (із захистом від відкриття дублікатів вікна), швидкою зупинкою, очищенням видалених файлів, пошуком по всій бібліотеці, поточній папці або тегах, вибором кількості результатів (`20–2000`) та автоматичним збереженням усіх обраних папок і параметрів.
-* 📄 **Вбудований експорт PDF-каталогів:**
-  * Створення акуратних PDF-каталогів із мініатюрами та назвами файлів прямо з дерева каталогів, дерева тегів або поточного в'юпорта.
-  * Гнучкі налаштування: формати `A4 / A3` (книжкова та альбомна орієнтація), світла/темна тема сторінки, вибір кількості колонок, якості фото та автостиснення під заданий ліміт у МБ.
-  * Підтримка послідовного експорту по дереву підкаталогів і підтегів (в один PDF із заголовками розділів або в окремі PDF-файли для кожної підпапки/підтегу).
-* 🏷️ **Оновлена навігація в дереві тегів і каталогів:**
-  * У дереві тегів додано перемикач **«Відображати файли з підтегів»** та дію **«Застосувати до підтегів»** (за аналогією з деревом каталогів), а також уточнено підписи контекстного меню.
-* 🔌 **Розширена підтримка 3ds Max 2014–2027:**
-  * Оновлено всі скрипти інтеграції (`Listener`, `Macro`, `Smart Relink`, `Collect Assets`) для стабільної роботи на **.NET Framework 4.8**, **.NET 8** та **.NET 10 (3ds Max 2027)**.
-  * Додано fallback на `Standardmaterial` у PBR-конструкторі для **3ds Max 2014–2016** та виправлено пошук `3dsmaxbatch.exe` через вкладені гілки реєстру на нестандартних дисках.
-* 🔒 **Стабільність, безпека та чіткіший UI:**
-  * Усунено розмиття логотипа у вікнах активації, привітання, оновлення й «Про програму» (HiDPI-рендер), виправлено краш DirectML/Pillow при паралельному AI-пошуку, покращено відображення випадаючих списків у темній і світлій темах, посилено захист ліцензування та проведено модульну реорганізацію проєкту.
+* ⌨️ **Власні гарячі клавіші (30 швидких дій):**
+  * Додано окрему вкладку **«Гарячі клавіші»** у налаштуваннях із групуванням (галерея/оверлей, навігація/вікна, інструменти), пошуком, миттєвим перехопленням клавіш незалежно від розкладки **EN/UK**, перевіркою конфліктів та індивідуальним/загальним скиданням.
+  * Змінені комбінації одразу синхронізуються в усіх меню, кнопках, підказках та вікні «Про програму» без перезапуску.
+* 🔄 **Живе автооновлення папок і фіксація позиції в'юпорта:**
+  * Відкрита папка (включно з режимом «Усі підпапки») тепер автоматично відстежує додані й видалені файли на диску **без ручного `F5`**, без миготіння та без `LoadingOverlay`.
+  * Повзунок скролу прив'язується до **опорної видимої картинки**: навіть при додаванні файлів вище екрана вона залишається на тому самому місці, а при появі нового парного `.jpg/.png` поруч із `.max` чи архівом прев'ю підтягується автоматично.
+* 📁 **Перейменування папок та плавне пакетне переміщення:**
+  * Додано перейменування кореневих папок і підпапок (`ПКМ → ✏️ Перейменувати папку` або **`F2`**) із безпечним звільненням Win32-хендлів, підтримкою зміни регістру на NTFS та автоматичним оновленням дерева, кольорів, тегів, улюбленого, проєктів і AI-індексу.
+  * Переміщення й копіювання великої кількості файлів (зокрема Drag & Drop у в'юпорти) переведено у фоновий потік, а SQLite-база AI-пошуку оновлюється пакетом за лічені мілісекунди через нові індекси.
+* 🏷️ **Адаптивні бейджі тегів на картках та оверлей без моргання:**
+  * Кількість кольорових пігулок тегів на картках у галереї автоматично підлаштовується під поточний масштаб/ширину картки (від `Тег… (+N)` на малих до повного ряду тегів на великих).
+  * Усунено миготіння зображення при відкритті та перемиканні файлів у повноекранному оверлеї перегляду.
+* 💽 **Розширений «Дисковий Кеш» і швидший запуск:**
+  * У вкладці **«Дисковий Кеш»** тепер окремо відображаються й очищаються: **мініатюри та ескізи**, **база AI-індексу** (`visual_search.db` з `VACUUM` для реального звільнення місця) та **ONNX-моделі CLIP**. Очищення мініатюр більше не видаляє AI-індекс.
+  * Оптимізовано збірку (вилучено зайві ML-залежності з білда) та відкладено важкі імпорти на старті — програма відкривається значно швидше.
 
 ### ✨ Основні можливості
 
@@ -56,16 +56,16 @@
   * **CG-Viz Collect Assets:** розумне сортування по папках (`Textures`, `HDRI`, `IES`, `Proxy`, `LUT`, `Materials`), ізольований збір із виділених об'єктів за `MatID`, архівація `.zip/.rar/.7z` (3 рівні стиснення), перейменування текстур, транслітерація та автозвіт `_Info.txt`.
   * Єдина категорія **`CG-Viz Explorer`** у тулбарі 3ds Max для всіх 5 інструментів та тиха автосинхронізація скриптів й іконок.
 * 🧠 **AI-пошук та PDF-каталоги:**
-  * Офлайн AI візуальний пошук схожих моделей, матеріалів і текстур (CLIP / ONNX, NVIDIA RTX GPU / CPU) та вбудований експорт PDF-каталогів по дереву папок, тегів або поточному в'юпорту з автостисненням.
+  * Офлайн AI візуальний пошук схожих моделей, матеріалів і текстур (CLIP / ONNX, NVIDIA RTX GPU / CPU, ліміт `20–2000`, немодальний індексатор, окреме керування кешем та моделями) та вбудований експорт PDF-каталогів по дереву папок, тегів або поточному в'юпорту з автостисненням.
 * 🎨 **Повний цикл роботи з матеріалами (`.mat`) і текстурами:**
   * Панель-роллаут у 3ds Max для експорту матеріалів із текстурами (`Maps/`), швидкого накладання `.mat` на виділені об'єкти та 3D-рендеру прев'ю через *Corona Renderer* (*ShaderBall, Fabric, Parquet*).
   * Студійний **PBR-генератор** (7 карт, справжній **16-bit Displacement**, 4 режими прев'ю з 3D-сферою, пресети поверхонь і збірка в 3ds Max в 1 клік) та **генератор безшовних текстур Seamless Studio** (*Crop, Smooth 2-Pass, Smart Seam Min-Cut, Multiband*, 8 пресетів, перехід *«Зберегти ➔ PBR»*).
   * Пакетний оптимізатор HDRI/EXR, 360°-перегляд панорам із регулюванням експозиції, HD-рендер IES-профілів, конвертер зображень із підтримкою кириличних шляхів та вбудований перегляд/редагування документів (PDF, DOCX, DOC, RTF, TXT).
 * 🗂️ **Розумна організація бібліотеки:**
-  * Мульти-в'юпорт (**1 / 2 / 4 панелі**), мультипроєктний підбір (**Project Kit 🎯** з автоочисткою при виході), вкладка **Улюблене (⭐)**, дерево папок і тегів із 3D-емодзі та 138 PNG-іконками, перемикачами підпапок/підтегів, лічильниками файлів, швидким переходом до розташування файлу в каталозі, переприв'язкою переміщених каталогів і гарячими клавішами незалежно від розкладки (`Space`, `F`, `P`, `T`, `Ctrl+F`, `Ctrl+C`).
-  * Автоматичне зв'язування `.max`, архівів і `.mat`-файлів із прев'ю, бейджі форматів на картках, виявлення непарних файлів (⚠️) та зручний Drag & Drop.
+  * Мульти-в'юпорт (**1 / 2 / 4 панелі**), мультипроєктний підбір (**Project Kit 🎯** з автоочисткою при виході), вкладка **Улюблене (⭐)**, дерево папок і тегів із 3D-емодзі та 138 PNG-іконками, адаптивними бейджами тегів на картках, перемикачами підпапок/підтегів, лічильниками файлів, перейменуванням папок (`F2`), живим автооновленням відкритої папки з фіксацією скролу, швидким переходом у каталог, переприв'язкою переміщених каталогів і **30 налаштовуваними гарячими клавішами** незалежно від розкладки.
+  * Автоматичне зв'язування `.max`, архівів і `.mat`-файлів із прев'ю, бейджі форматів на картках, виявлення непарних файлів (⚠️) та неблокуючий Drag & Drop.
 * 🖥️ **Сучасний інтерфейс:**
-  * Темна (Dark) і світла (Light) теми оформлення, плавні анімації інтерфейсу та Toast-сповіщення, повна українська та англійська локалізація, вбудовані аудіо/відеоплеєри та фонова система автооновлення через GitHub.
+  * Темна (Dark) і світла (Light) теми оформлення, плавні анімації інтерфейсу, повноекранний перегляд без моргання та Toast-сповіщення, повна українська та англійська локалізація, вбудовані аудіо/відеоплеєри, роздільний моніторинг дискового й AI-кешу та фонова система автооновлення через GitHub.
 
 ---
 
@@ -80,33 +80,33 @@
 
 ## 🇬🇧 English Overview
 
-**CG-Viz Explorer (v0.2.1 — Dec 27, 2026)** is a high-performance asset manager designed for 3D artists and architectural visualizers. It streamlines organizing 3D models, `.mat` libraries, PBR textures, IES lights, documents, and HDRI maps while providing a direct bridge to **Autodesk 3ds Max (2014–2027)**, offline AI visual similarity search, built-in PDF catalog export, a headless batch & live 3D preview renderer, and studio texture generators.
+**CG-Viz Explorer (v0.2.2 — Dec 30, 2026)** is a high-performance asset manager designed for 3D artists and architectural visualizers. It streamlines organizing 3D models, `.mat` libraries, PBR textures, IES lights, documents, and HDRI maps while providing a direct bridge to **Autodesk 3ds Max (2014–2027)**, offline AI visual similarity search, built-in PDF catalog export, a headless batch & live 3D preview renderer, and studio texture generators.
 
-### 🆕 What's New in v0.2.1
+### 🆕 What's New in v0.2.2
 
-* 🧠 **Built-in Offline AI Visual Search (CLIP / ONNX):**
-  * Find visually similar 3D models, materials, and textures by reference image (Drag & Drop, file picker, clipboard screenshot paste `Ctrl+V`, or directly from any gallery card).
-  * Built-in library indexer with automatic hardware detection: maximum indexing speed on **NVIDIA RTX GPUs (DirectML)** plus full **CPU** support on any PC.
-  * Non-modal window (continue working in the app while indexing, with single-instance protection), responsive stop/cleanup of deleted entries, scope filtering (entire library, current folder, or tags), selectable result limit (`20–2000`), and persistent folder/filter preferences.
-* 📄 **Built-in PDF Catalog Exporter:**
-  * Export clean PDF catalogs with thumbnails and filenames directly from the folder tree, tag tree, or active viewport.
-  * Configurable page size & orientation (`A4 / A3`, Portrait/Landscape), Dark/Light page themes, column count, image quality, and automatic file-size compression to a target MB limit.
-  * Ordered hierarchical export across subfolders and subtags (combined into one sectioned PDF or split into separate PDFs per subfolder/subtag).
-* 🏷️ **Enhanced Tag & Folder Tree Controls:**
-  * Added **Show files from subtags** and **Apply to subtags** options to the tag tree context menu (matching folder tree behavior), along with refined subfolder context labels.
-* 🔌 **Expanded Autodesk 3ds Max 2014–2027 Support:**
-  * Updated all 3ds Max scripts (`Listener`, `Macro`, `Smart Relink`, `Collect Assets`) with safe `.NET` assembly preloading for **.NET Framework 4.8**, **.NET 8**, and **.NET 10 (3ds Max 2027)**.
-  * Added `Standardmaterial` fallback in the PBR material builder for **3ds Max 2014–2016** and fixed nested Registry discovery of `3dsmaxbatch.exe` on non-default drives.
-* 🔒 **Stability, Security & Crisp HiDPI UI:**
-  * Replaced blurry 16px ICO logos with crisp HiDPI rounded logos across Activation, Welcome, Update, and About dialogs, fixed DirectML/Pillow thread-safety crash during concurrent AI search & indexing, fixed QComboBox popup styling in Dark/Light themes, hardened license validation, and reorganized the codebase into clean modules.
+* ⌨️ **Customizable Hotkeys (30 Quick Actions):**
+  * Added a dedicated **Hotkeys** tab in Settings with grouped actions (gallery/overlay, navigation/windows, tools), search filter, layout-independent **EN/UK** key capture, conflict detection/resolution, and individual or global reset.
+  * Changes apply live across all menus, tooltips, buttons, and the About dialog without restarting.
+* 🔄 **Live Folder Auto-Sync & Pinned Viewport Scroll:**
+  * Open folders (including recursive *All subfolders* mode) now detect added and deleted files automatically **without pressing `F5`**, without flicker, and without showing the loading overlay.
+  * Scrolling is anchored to the **visible reference card**: even when new files appear above the viewport, the image stays pinned at the exact same vertical position, and newly added sidecar `.jpg/.png` previews invalidate stale `.max`/archive placeholders automatically.
+* 📁 **Folder Rename & Non-Blocking Batch Moves:**
+  * Added folder renaming for both root and nested folders (`RMB → ✏️ Rename Folder` or **`F2`**) with safe Win32 handle release, NTFS case-only rename support, and full remapping of tree nodes, colors, tags, favorites, Project Kits, and the AI index.
+  * Batch file moves/copies (including viewport Drag & Drop) now run asynchronously in a background worker thread, backed by indexed batch SQLite updates for instant AI index remapping.
+* 🏷️ **Adaptive Tag Pills & Flicker-Free Preview Overlay:**
+  * Gallery cards dynamically render as many colored tag pills as fit the current zoom level and card width (compact `Tag… (+N)` on small cards, full row on large cards).
+  * Fixed image flicker when opening or switching assets in the fullscreen preview overlay.
+* 💽 **Enhanced Disk Cache & Faster Startup:**
+  * The **Disk Cache** tab now separately reports and manages **Thumbnails & Previews**, the **AI Index DB** (`visual_search.db` with `VACUUM` space reclamation), and **CLIP ONNX Models**; clearing thumbnails no longer deletes the AI index.
+  * Optimized EXE packaging (excluded unused ML dependencies) and deferred heavy startup imports for noticeably faster launch times.
 
 ### ✨ Key Features
 
 * 🔌 **One-Click 3ds Max Bridge (2014–2027):** Unpack archives (`.zip`, `.rar`, `.7z`) or merge `.max` files directly into your active 3ds Max session with post-import cleanup; **Batch & Live 3D Preview Renderer** via `3dsmaxbatch.exe` (Corona, V-Ray CPU/GPU, custom `.max` scenes with camera scanning, Clay/Wireframe, 4 backgrounds including alpha transparency, adaptive watermark, ETA & auto-tagging); **CG-Viz Smart Relink** (`File | Type | Old Path` table, *Corona, V-Ray, FStorm, Arnold, Redshift, Octane, OSL*, `MultiTexture`, IES & proxies, duplicate picker); **CG-Viz Collect Assets** (smart folder sorting, `MatID`-accurate selected-objects isolation, `.zip/.rar/.7z` archiver with compression presets, texture renaming, transliteration, auto `_Info.txt`); and a unified **`CG-Viz Explorer`** toolbar category for all 5 tools.
-* 🧠 **AI Visual Search & PDF Catalogs:** Offline CLIP/ONNX visual similarity search (NVIDIA RTX GPU / CPU) and built-in PDF catalog exporter for folders, tags, and viewports with automatic compression.
+* 🧠 **AI Visual Search & PDF Catalogs:** Offline CLIP/ONNX visual similarity search (NVIDIA RTX GPU / CPU, `20–2000` result limit, non-modal background indexer, dedicated cache/model controls) and built-in PDF catalog exporter for folders, tags, and viewports with automatic compression.
 * 🎨 **Full Material (`.mat`) & Texture Suite:** Built-in 3ds Max rollout to fetch/apply `.mat` libraries and render studio previews via *Corona Renderer* (*ShaderBall, Fabric, Parquet*), paired with the **Studio PBR Map Generator** (7 maps, true 16-bit Displacement, 3D Sphere preview, one-click 3ds Max material assembly), **Seamless Texture Studio** (*Crop, Smooth 2-Pass, Smart Seam Min-Cut, Multiband*, 8 presets, one-click *Save ➔ PBR*), batch image converter with Unicode path support, HDRI resizer & 360° panorama viewer with exposure control, IES photometric viewer, and built-in document viewers/editors (PDF, DOCX, DOC, RTF, TXT).
-* 🗂️ **Smart Library Organization:** Multi-viewport layouts (**1 / 2 / 4 panes**), multi-project **Project Kit (🎯)** with per-project auto-clear on exit, **Favorites (⭐)**, folder and multi-level tag trees with 3D emojis + 138 PNG icons, subfolder/subtag toggles and optional item counters, animated **Locate in Catalog**, moved-folder relinking, layout-independent hotkeys (`Space`, `F`, `P`, `T`, `Ctrl+F`, `Ctrl+C`), automatic preview pairing, format badges, orphan file detection (⚠️), and seamless Drag & Drop.
-* 🖥️ **Modern Interface:** Dark & Light themes, smooth UI animations & toast notifications, full Ukrainian & English localization, built-in audio/video players, and background GitHub auto-updates.
+* 🗂️ **Smart Library Organization:** Multi-viewport layouts (**1 / 2 / 4 panes**), multi-project **Project Kit (🎯)** with per-project auto-clear on exit, **Favorites (⭐)**, folder and multi-level tag trees with 3D emojis + 138 PNG icons, adaptive card tag pills, subfolder/subtag toggles and optional item counters, folder rename (`F2`), live folder auto-sync with anchored scroll preservation, animated **Locate in Catalog**, moved-folder relinking, **30 customizable layout-independent hotkeys**, automatic preview pairing, format badges, orphan file detection (⚠️), and non-blocking Drag & Drop.
+* 🖥️ **Modern Interface:** Dark & Light themes, smooth UI animations, flicker-free fullscreen preview overlay & toast notifications, full Ukrainian & English localization, built-in audio/video players, separate disk/AI cache management, and background GitHub auto-updates.
 
 ### 🔗 Official Links & Licensing
 

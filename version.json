@@ -1,19 +1,19 @@
 {
-  "latest_version": "0.2.2",
-  "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.v0.2.2.exe",
+  "latest_version": "0.2.3",
+  "download_url": "https://github.com/OleksiiVisualizer/CG-Viz-Explorer/releases/download/CG_VIZ_Explorer/CG-Viz.Explorer.v0.2.3.exe",
   "update_url": "https://t.me/CG_Viz_Explorer",
   "changelog_uk": [
-    "⌨️ Налаштування гарячих клавіш: нова вкладка «Гарячі клавіші» для 30 швидких дій (галерея, навігація, вікна, інструменти) незалежно від розкладки EN/UK, із пошуком, захистом від конфліктів, скиданням і миттєвим оновленням усіх підказок",
-    "🔄 Живе автооновлення папки та фіксація в'юпорта: додані й видалені файли автоматично з'являються/зникають без F5 і без миготіння (у включно з підпапками), парні прев'ю підтягуються одразу, а повзунок і видима опорна картинка лишаються на тому самому місці",
-    "📁 Перейменування папок та плавне пакетне переміщення: додано перейменування папок у дереві (ПКМ / F2) з безпечним звільненням Win32-хендлів і повним переприв'язанням тегів, кольорів, фільтрів та AI-індексу; переміщення файлів винесено у фоновий потік із швидким транзакційним оновленням SQLite AI-бази",
-    "🏷️ Адаптивні теги на картках і перегляд без моргання: кількість кольорових бейджів тегів на картках тепер автоматично підлаштовується під масштаб/ширину в'юпорта; усунено миготіння зображення при відкритті та перемиканні в оверлеї перегляду",
-    "💽 Розширений «Дисковий Кеш» і швидший запуск: окремий показ та очищення мініатюр, бази AI-індексу (з VACUUM для звільнення місця) та ONNX-моделей CLIP; очищення мініатюр більше не видаляє AI-індекс; оптимізовано збірку (вилучено зайві ML-пакети) та прискорено старт програми"
+    "⚡ Виправлено зависання при запуску з великою рекурсивною папкою: прибрано синхронний os.walk із GUI-потоку при старті, підключення live-спостерігача переведено на RAM-індекс після завершення фонового сканування (ліміт 32 папки в 1 слоті Win32)",
+    "⌨️ Налаштування гарячих клавіш (30 швидких дій): окрема вкладка «Гарячі клавіші» незалежно від розкладки EN/UK, із пошуком, захистом від конфліктів, скиданням і миттєвим оновленням усіх підказок",
+    "🔄 Живе автооновлення папки та фіксація в'юпорта: додані й видалені файли автоматично з'являються/зникають без F5 і без миготіння (включно з підпапками), парні прев'ю підтягуються одразу, а повзунок і видима опорна картинка лишаються на тому самому місці",
+    "📁 Перейменування папок (ПКМ / F2) та плавне пакетне переміщення: безпечне звільнення Win32-хендлів, повне переприв'язання тегів, кольорів, фільтрів та AI-індексу; пакетне переміщення у фоновому потоці з індексованим швидким оновленням SQLite AI-бази",
+    "🏷️ Адаптивні теги на картках, оверлей без моргання та розширений «Дисковий Кеш»: кількість кольорових бейджів тегів підлаштовується під масштаб в'юпорта; окремий показ і очищення мініатюр, бази AI-індексу (з VACUUM) та ONNX-моделей CLIP без видалення індексу при очищенні мініатюр; оптимізована збірка та швидший запуск"
   ],
   "changelog_en": [
-    "⌨️ Customizable Hotkeys: added a dedicated 'Hotkeys' settings tab covering 30 quick actions (gallery, navigation, windows, tools) with layout-independent EN/UK capture, search filter, conflict resolution, reset controls, and live tooltip updates across the UI",
+    "⚡ Fixed startup freeze with large flattened folders: removed synchronous os.walk from the GUI thread on startup; live folder watcher now attaches from RAM after background scan completes (capped at 32 folders within one Win32 handle slot)",
+    "⌨️ Customizable Hotkeys (30 quick actions): dedicated 'Hotkeys' settings tab with layout-independent EN/UK capture, search filter, conflict resolution, reset controls, and live tooltip updates across the UI",
     "🔄 Live Folder Auto-Sync & Pinned Viewport Scroll: added and deleted files sync automatically without F5 or flicker (including recursive subfolder mode), sidecar previews invalidate cleanly, and the scrollbar pins the exact visible anchor image in place",
-    "📁 Folder Rename & Non-Blocking Batch Moves: added folder rename (RMB / F2) with safe Windows handle release and full remapping of tags, colors, filters, and the AI index; batch file moves now run on a background worker thread with indexed SQLite AI-DB remapping",
-    "🏷️ Adaptive Tag Pills & Flicker-Free Overlay: cards dynamically display as many colored tag pills as fit the current zoom/width; eliminated image flicker when opening or switching assets in the fullscreen preview overlay",
-    "💽 Enhanced Disk Cache & Faster Startup: separate usage stats and cleanup for thumbnails, AI index DB (with VACUUM space reclamation), and CLIP ONNX models; thumbnail cleanup now protects the AI index; optimized EXE packaging and deferred heavy imports for significantly faster startup"
+    "📁 Folder Rename (RMB / F2) & Non-Blocking Batch Moves: safe Windows handle release with full remapping of tags, colors, filters, and the AI index; batch file moves run on a background worker thread with indexed SQLite AI-DB remapping",
+    "🏷️ Adaptive Tag Pills, Flicker-Free Overlay & Enhanced Disk Cache: cards dynamically display as many colored tag pills as fit the current zoom/width; separate stats and cleanup for thumbnails, AI index DB (with VACUUM), and CLIP ONNX models without deleting the AI index; optimized packaging and faster startup"
   ]
 }

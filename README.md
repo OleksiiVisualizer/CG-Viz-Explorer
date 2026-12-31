@@ -1,9 +1,9 @@
 <div align="center">
-  <h1>🚀 CG-Viz Explorer <code>v0.2.2</code></h1>
+  <h1>🚀 CG-Viz Explorer <code>v0.2.3</code></h1>
   <p>
     <b>Професійний менеджер 3D-асетів, матеріалів та текстур із прямою інтеграцією в Autodesk 3ds Max (2014–2027)</b><br>
     <i>Professional 3D Asset, Material &amp; Texture Manager for ArchViz &amp; 3D Artists</i><br>
-    <i>Останнє оновлення / Last updated: 30.12.2026</i>
+    <i>Останнє оновлення / Last updated: 31.12.2026</i>
   </p>
   <p>
     <a href="#-про-програму">🇺🇦 Українська</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#-english-overview">🇬🇧 English</a>
@@ -27,10 +27,12 @@
 
 ## 🇺🇦 Про програму
 
-**CG-Viz Explorer (v0.2.2 від 30.12.2026)** — це сучасний та швидкий провідник для 3D-візуалізаторів, розроблений для миттєвої навігації бібліотеками 3D-моделей, матеріалів (`.mat`), HDRI-карт, текстур, IES-профілів та документів із прямою інтеграцією в **3ds Max (2014–2027)**, офлайн AI-пошуком схожих моделей по фото, експортом PDF-каталогів, фоновим пакетним рендером прев'ю та вбудованими студійними генераторами текстур.
+**CG-Viz Explorer (v0.2.3 від 31.12.2026)** — це сучасний та швидкий провідник для 3D-візуалізаторів, розроблений для миттєвої навігації бібліотеками 3D-моделей, матеріалів (`.mat`), HDRI-карт, текстур, IES-профілів та документів із прямою інтеграцією в **3ds Max (2014–2027)**, офлайн AI-пошуком схожих моделей по фото, експортом PDF-каталогів, фоновим пакетним рендером прев'ю та вбудованими студійними генераторами текстур.
 
-### 🆕 Що нового у v0.2.2
+### 🆕 Що нового у v0.2.3
 
+* ⚡ **Виправлено зависання при старті на великих рекурсивних папках:**
+  * Прибрано синхронний `os.walk` із головного GUI-потоку під час відкриття папки з режимом «Усі підпапки». Тепер `QFileSystemWatcher` підключається суто з RAM після завершення фонового сканування (до 32 папок у межах одного слота хендлів Win32) — вікно відкривається миттєво.
 * ⌨️ **Власні гарячі клавіші (30 швидких дій):**
   * Додано окрему вкладку **«Гарячі клавіші»** у налаштуваннях із групуванням (галерея/оверлей, навігація/вікна, інструменти), пошуком, миттєвим перехопленням клавіш незалежно від розкладки **EN/UK**, перевіркою конфліктів та індивідуальним/загальним скиданням.
   * Змінені комбінації одразу синхронізуються в усіх меню, кнопках, підказках та вікні «Про програму» без перезапуску.
@@ -80,10 +82,12 @@
 
 ## 🇬🇧 English Overview
 
-**CG-Viz Explorer (v0.2.2 — Dec 30, 2026)** is a high-performance asset manager designed for 3D artists and architectural visualizers. It streamlines organizing 3D models, `.mat` libraries, PBR textures, IES lights, documents, and HDRI maps while providing a direct bridge to **Autodesk 3ds Max (2014–2027)**, offline AI visual similarity search, built-in PDF catalog export, a headless batch & live 3D preview renderer, and studio texture generators.
+**CG-Viz Explorer (v0.2.3 — Dec 31, 2026)** is a high-performance asset manager designed for 3D artists and architectural visualizers. It streamlines organizing 3D models, `.mat` libraries, PBR textures, IES lights, documents, and HDRI maps while providing a direct bridge to **Autodesk 3ds Max (2014–2027)**, offline AI visual similarity search, built-in PDF catalog export, a headless batch & live 3D preview renderer, and studio texture generators.
 
-### 🆕 What's New in v0.2.2
+### 🆕 What's New in v0.2.3
 
+* ⚡ **Fixed Startup Freeze on Large Flattened Folders:**
+  * Removed synchronous `os.walk` from the main GUI thread when opening folders with *All subfolders* enabled. `QFileSystemWatcher` now binds purely from RAM after the background scan finishes (up to 32 folders within a single Win32 handle slot), so the main window opens immediately.
 * ⌨️ **Customizable Hotkeys (30 Quick Actions):**
   * Added a dedicated **Hotkeys** tab in Settings with grouped actions (gallery/overlay, navigation/windows, tools), search filter, layout-independent **EN/UK** key capture, conflict detection/resolution, and individual or global reset.
   * Changes apply live across all menus, tooltips, buttons, and the About dialog without restarting.
